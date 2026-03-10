@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio Live</string>
+    <string name="widget_description">Radio Live Widget - Control radio playback from your home screen</string>
+    <string name="widget_title">Radio Live</string>
+    <string name="channel_name">Radio Playback</string>
+    <string name="channel_description">Controls radio playback in the background</string>
+</resources>
